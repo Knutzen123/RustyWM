@@ -1,0 +1,24 @@
+[package]
+name = "wm-compositor"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "wm-compositor"
+path = "src/main.rs"
+
+[dependencies]
+wm-core = { path = "../wm-core" }
+log.workspace = true
+thiserror.workspace = true
+
+# wlroots bindings (optional for compilation without system deps)
+wlroots = { workspace = true, optional = true }
+calloop = { workspace = true, optional = true }
+pixman = { workspace = true, optional = true }
+
+[features]
+default = []
+wayland = ["wlroots", "calloop", "pixman"]
