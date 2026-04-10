@@ -1,26 +1,23 @@
 ```
-# Dependencies
+# Build artifacts
 target/
+**/*.rs.bk
+
+# Dependencies
 Cargo.lock
 
 # Logs and temp files
 *.log
 *.tmp
 
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
 ```

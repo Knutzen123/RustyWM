@@ -22,9 +22,19 @@ wlroots = { workspace = true, optional = true }
 calloop = { workspace = true, optional = true }
 pixman = { workspace = true, optional = true }
 
+# Smithay for layer_shell_v1 (optional for headless/CI)
+smithay = { git = "https://github.com/Smithay/smithay", rev = "main", optional = true, default-features = false }
+
+# Render backends
+softbuffer = { version = "0.4", optional = true }
+wgpu = { version = "0.19", optional = true }
+
 [dev-dependencies]
 tempfile = "3.10"
 
 [features]
 default = []
 wayland = ["wlroots", "calloop", "pixman"]
+real-hw = ["smithay", "softbuffer"]
+wgpu = ["dep:wgpu"]
+headless = []
