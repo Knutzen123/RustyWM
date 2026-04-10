@@ -17,6 +17,7 @@ serde = { version = "1.0", features = ["derive"] }
 toml = "0.8"
 thiserror = "1.0"
 log = "0.4"
+notify = "6.1"
 
 # wm-compositor dependencies (wlroots bindings)
 wlroots = { git = "https://github.com/Smithay/wlroots-rs", rev = "main", optional = true }
